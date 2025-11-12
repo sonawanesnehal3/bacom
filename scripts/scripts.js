@@ -31,6 +31,23 @@ const CONFIG = {
     pdfViewerClientId: '23bd4fff42fc4b4da38b3d89492a0abc',
     pdfViewerReportSuite: 'adbadobedxqa',
   },
+  languages: {
+    en: {
+      tk: 'hah7vzn.css',
+      regions: [
+        { region: 'us' },
+        { region: 'gb' },
+        { region: 'apac', ietf: 'en' },
+      ],
+    },
+    de: {
+      tk: 'hah7vzn.css',
+      regions: [
+        { region: 'ch' },
+        { region: 'de' },
+      ],
+    },
+  },
   locales: {
     '': { ietf: 'en-US', tk: 'hah7vzn.css' },
     ae_ar: { ietf: 'ar', tk: 'qxw8hzm.css', dir: 'rtl' },
